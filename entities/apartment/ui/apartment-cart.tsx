@@ -8,7 +8,7 @@ export default function ApartmentCart({ apartment }: ICart) {
     return (
         <>
 
-            <div className="flex flex-col bg-neutral-800 rounded-xl overflow-hidden border border-neutral-700/50 shadow-lg hover:shadow-2xl transition-all duration-300 group:">
+            <div className="flex flex-col bg-neutral-800 rounded-xl overflow-hidden border border-neutral-700/50 shadow-lg hover:shadow-2xl transition-all duration-300 group">
                 <div className="relative h-48 w-full overflow-hidden">
                     <Image src={apartment.image}
                         alt="..."
@@ -22,21 +22,21 @@ export default function ApartmentCart({ apartment }: ICart) {
                     </h2>
 
                     <div className="flex items-center gap-3 text-sm text-neutral-400 mb-4">
-                        <span>{apartment.rooms} комн.</span>
+                        <span>{apartment.rooms} room.</span>
                         <span className="text-neutral-600">|</span>
                         <span>{apartment.area} м²</span>
                     </div>
 
                     <div className="mt-auto flex items-center justify-between pt-4 border-t border-neutral-700/50">
                         <div>
-                            <p className="text-xs text-neutral-400 uppercase tracking-wider">Цена</p>
+                            <p className="text-xs text-neutral-400 uppercase tracking-wider">Price</p>
                             <p className="text-xl font-bold text-emerald-400">
                                 {apartment.price.toLocaleString('ru-RU')} ₽
                             </p>
                         </div>
                         <Link
                             href={`/apartments/${apartment.id}`}
-                            className="px-4 py-2 bg-blue-600 hover:bg-blue-500 text-white text-sm font-medium rounded-lg transition-colors duration-200">
+                            className="px-4 py-2 bg-[#FF244A] hover:bg-red-500 text-white text-sm font-medium rounded-lg transition-colors duration-200">
                             View Details
                         </Link>
                     </div>

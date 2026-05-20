@@ -5,7 +5,7 @@ export interface IApartment {
     rooms: number
     area: number
     image: string
-    description: string
+    description?: string
 }
 
 
